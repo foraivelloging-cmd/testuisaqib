@@ -794,7 +794,8 @@ VALUES (
     "localhost",
     "127.0.0.1",
     "testuisaqib.vercel.app",
-    "mrsaqib242.vercel.app"
+    "mrsaqib242.vercel.app",
+    "saqib242.com"
   ]
 }'::jsonb,
   timezone('utc'::text, now())

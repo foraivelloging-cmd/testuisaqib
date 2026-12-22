@@ -534,7 +534,8 @@ export const DEFAULT_SITE_CONFIG: SiteSettingsConfig = {
   paymentMethods: DEPOSIT_METHODS,
   categories: CATEGORY_META,
   visibility: DEFAULT_SITE_VISIBILITY,
-  seo: DEFAULT_SITE_SEO
+  seo: DEFAULT_SITE_SEO,
+  authorizedDomains: ['localhost', '127.0.0.1', 'testuisaqib.vercel.app', 'mrsaqib242.vercel.app', 'saqib242.com']
 };
 
 
@@ -591,6 +592,6 @@ export function deepMergeSiteConfig(raw: unknown): SiteSettingsConfig {
     },
     authorizedDomains: Array.isArray(obj.authorizedDomains) && obj.authorizedDomains.length > 0
       ? obj.authorizedDomains
-      : ['localhost', '127.0.0.1', 'testuisaqib.vercel.app', 'mrsaqib242.vercel.app'],
+      : ['localhost', '127.0.0.1', 'testuisaqib.vercel.app', 'mrsaqib242.vercel.app', 'saqib242.com'],
   };
 }

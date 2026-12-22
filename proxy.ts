@@ -220,6 +220,9 @@ export function proxy(request: NextRequest) {
           .map((d) => d.trim().toLowerCase())
           .filter(Boolean);
 
+        // Built-in core authorized domains (includes custom primary domain + subdomains)
+        envAllowedDomains.push('testuisaqib.vercel.app', 'mrsaqib242.vercel.app', 'saqib242.com');
+
         const appUrl = process.env.APP_URL || process.env.NEXT_PUBLIC_APP_URL || '';
         if (appUrl) {
           try {
